@@ -78,3 +78,9 @@ logs/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Local notes & draft documents
+txt
+Multi-tenant Notion.md
+implemen_conversation.md
+
